@@ -17,6 +17,6 @@ Cada fase del proyecto cuenta con su **propio repositorio** dentro de esta organ
 
 | Repositorio | Descripción | Enlace |
 |---|---|---|
-| `cabello-perfecto-fase-1` | Evidencias de la Fase 1 | *(agregar enlace)* |
+| `cabello-perfecto-fase-1` | Evidencias de la Fase 1 | *[Link](https://github.com/Contrum-Projects/fase-1)* |
 | `cabello-perfecto-fase-2-avances` | Evidencias de avances de la Fase 2 | *(agregar enlace)* |
 | `cabello-perfecto-fase-2-final` | Evidencias de la entrega final de la Fase 2 | *(agregar enlace)* |
